@@ -1,4 +1,4 @@
-const files=["192.png","512.png","apple.png","index.html","logo.svg","manifest.webmanifest","mask.png","studio.svg","assets/dashboard-C81xuCTf.js","assets/index-DIIwC6n_.css","assets/index-DjEkFMfL.js","assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2","assets/manrope-greek-wght-normal-DYTlBpHj.woff2","assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2","assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2"], version="353afdac48b76206";
+const files=["192.png","512.png","apple.png","index.html","logo.svg","manifest.webmanifest","mask.png","studio.svg","assets/dashboard-C81xuCTf.js","assets/index-DIIwC6n_.css","assets/index-DjEkFMfL.js","assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2","assets/manrope-greek-wght-normal-DYTlBpHj.woff2","assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2","assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2"], version="a96bc982fd0b75a0";
 /* global files, version */
 const prefix = 'codequiz:' + self.registration.scope + ':'
 const name = prefix + version
